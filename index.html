@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Emoji Match — a fun little game</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>🎉 Emoji Match</h1>
+      <p class="subtitle">Flip the cards. Find the pairs. Beat your best score!</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <span class="stat-label">Moves</span>
+        <span class="stat-value" id="moves">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Time</span>
+        <span class="stat-value" id="timer">0:00</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Best</span>
+        <span class="stat-value" id="best">—</span>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="difficulty" id="difficulty">
+        <button class="diff-btn active" data-size="4x3">Easy</button>
+        <button class="diff-btn" data-size="4x4">Medium</button>
+        <button class="diff-btn" data-size="6x4">Hard</button>
+      </div>
+      <button class="restart-btn" id="restart">🔄 Restart</button>
+    </section>
+
+    <main class="board" id="board"></main>
+
+    <div class="win-overlay" id="winOverlay">
+      <div class="win-card">
+        <h2>🏆 You did it!</h2>
+        <p id="winStats"></p>
+        <button id="playAgain">Play Again</button>
+      </div>
+    </div>
+
+    <canvas id="confetti"></canvas>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
